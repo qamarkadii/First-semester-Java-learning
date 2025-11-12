@@ -1,2 +1,2 @@
 # First-semester-Java-learning
-This every code I wrote and learnt, in my first semester in AI!.
+Hello, this isn't any impressing code, or any big project, but just to show my progress in learning java language!.
